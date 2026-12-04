@@ -14,7 +14,6 @@ File Format : .pbix for development  and .png for dashboard preview.
 DATA SOURCE : 
 This data download on Kaggle for making this dashboard, including details on there Products, Categories, Subcatagaries,Market,Order data Shipind date,Region,States,Cities. 
 
-FEATURE AND HIGHLIGHTS : 
 **Goal of the Dashboard** : 
 Monitor overall sales and profitability.
 Identify high-performing markets and product categories.
