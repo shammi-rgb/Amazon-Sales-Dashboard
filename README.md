@@ -1,5 +1,5 @@
 
-**PROJECT TITLE** : AMAZON SALES ANALYTICS 
+**PROJECT TITLE** : **AMAZON SALES ANALYSIS**
 This Dashboard is used to monitor Amazon's overall sales performance, profitability, customer activity, product categories, and geographical sales distribution through an interactive Power BI dashboard. 
 
 **DISCRIPTION** : Developed an interactive Power BI dashboard to analyze Amazon's sales performance, profitability, customer trends, and geographical distribution. Visualized key KPIs, including $12.64M in total sales, $1.47M in profit, and 25K orders. Used interactive filters, market-wise analysis, category-wise sales comparisons, and geographical insights to identify business trends and support data-driven decision-making.
@@ -28,5 +28,5 @@ Product Strategy : Understand category-wise revenue contribution
 Market Expansion : Identify potential growth regions
 Decision-Making	 : Data-backed strategic planning  
 
-**SCREEN SHORT**:
+**SCREEN SHOT**:
 https://github.com/shammi-rgb/Amazon-Sales-Dashboard/blob/main/Amazon%20Dashbord.jpeg
